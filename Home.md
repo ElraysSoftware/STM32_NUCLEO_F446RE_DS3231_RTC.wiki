@@ -1,0 +1,4 @@
+# Theory of Operation
+The DS3231 Real-Time Clock is battery backed. Once the date and time are configured, they are maintained either by Nucleo board power when the board is powered on or by battery when the board is powered off. The DS3231 communicates with the STM32 MCU via an I2C interface.
+
+Two RS-232 Serial interfaces are used. The Virtual Com port is used for writing debug messages to a terminal on the PC. The debug log messages have a timestamp that is derived from date/time values read from the RTC. The second serial port is used to present a character menu. This menu allows the user to configure the RTC.
